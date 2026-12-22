@@ -1,6 +1,6 @@
 # ASP-DAC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/ASP-DAC_atlas/**
+**Open the atlas: https://atlas-science.github.io/ASP-DAC_atlas/**
 
 A map of the people of **ASP-DAC (the Asia and South Pacific Design Automation Conference)**,
 the main conference on electronic design automation in Asia and the Pacific, held every January
@@ -56,7 +56,7 @@ A few authors of the items added from Crossref are not in dblp; they are shown b
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.

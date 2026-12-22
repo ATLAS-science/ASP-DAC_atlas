@@ -4,8 +4,8 @@ id: aspdac                     # short id, lower case; ids of papers start with 
 short: ASP-DAC
 name: Asia and South Pacific Design Automation Conference
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/ASP-DAC_atlas
-site: https://zebozebo702.github.io/ASP-DAC_atlas/
+repo: https://github.com/ATLAS-science/ASP-DAC_atlas
+site: https://atlas-science.github.io/ASP-DAC_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at ASP-DAC (the Asia and South Pacific
   Design Automation Conference), the main conference on electronic design automation in Asia and
